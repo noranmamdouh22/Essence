@@ -1,0 +1,1237 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Inter',sans-serif;
+}
+.header{
+    height: 60px;
+    width: 100%;
+    background-color:rgba(152, 89, 114, 0.632);
+    position: relative;
+    border-radius: 7px;
+    position: fixed;
+    z-index: 100;
+    margin-left: 2px;
+}
+.icon1{
+    font-size: 30px;
+    margin-top: 8px;
+    margin-left: 25px;
+    color: rgb(249, 249, 242);
+}
+.header input{
+    height: 35px;
+   width: 240px;
+   border-radius: 200px;
+   margin-left: 15px;
+  
+}
+.icon2{
+    position: absolute;
+    margin-left: -225px;
+    margin-top: 20;
+}
+.listhome{
+    list-style: none;
+    margin-right: 90px;
+    margin-top: -25;
+    position: relative;
+
+}
+.listhome  li{
+display: inline-block;
+margin-left: 30px;
+float: right;
+position: relative;
+}
+.listhome a{
+    font-weight:bold;
+    color: rgb(245, 245, 229);
+    position: relative;
+}
+.dropdown{
+    position: relative;
+}
+.dropdown-menu{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 127px;
+    height: 150px;
+    background: white;
+    list-style: none;
+    display: none;
+    border-radius: 10px;
+    padding: 10px 0px ;
+    margin-top: 7px;
+ }
+ .dropdown-menu li{
+    display: block;
+    padding: 12px;
+ }
+ .dropdown:hover .dropdown-menu{
+    display: block;
+ }
+.dropdown-menu li a{
+    display: block;
+    color: black;
+    text-decoration: none;
+    text-align:center;
+    padding: 0px 0px;
+}
+.dropdown a{
+    text-decoration: none;
+}
+ /* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+.listhome li::after{
+    content: "";
+    height:3px ;
+    width:0;
+
+    bottom: -6;
+    left:0; 
+
+   background-color: rgb(232, 169, 191);  
+    position: absolute;
+   
+     }
+ .listhome li:hover::after{
+     background-color: rgb(234, 166, 209);
+     height: 3px;
+    width:100% ;
+    opacity: 0.8;
+    transition: 1s;
+}
+ /* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+
+ /* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+ .home{
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    margin-left: 2px;
+ } 
+ .home img{
+     width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    margin-left:2px;
+    border-radius: 10px;
+ }
+ .overlay-home{
+position: absolute;
+height: 100%;
+width: 100%;
+top: 0;
+left:0 ;
+background:rgba(0, 0, 0, 0.7) ;
+border-radius: 10px;
+margin-left: 2px;
+ }
+ .content-home{
+    width: 55%;
+    top: 50%;
+    left:50%;
+    transform: translate(-50% , -50%);
+    position: absolute;
+ }
+ .home h2{
+    font-weight:bold;
+    font-size: 60px;
+    text-align: center;
+    color: rgb(143, 94, 114);
+ }
+ .home p{
+    font-style: italic;
+    color: rgb(237, 210, 221);
+    margin: auto;
+    letter-spacing: 2px;
+    line-height: 1.5;
+font-family: poppins;
+ }
+ .btn1{
+margin-left: 220px;
+  padding: 17px;
+  background-color: rgb(235, 201, 208);
+  border: none;
+  border-radius: 15px;
+  font-size: 18px;
+  font-weight: 450;
+  text-transform: capitalize;
+
+ }
+ .btn2{
+  margin-left: 5px;
+  padding: 17px;
+  background-color: rgb(214, 171, 180);
+  border: none;
+  border-radius:15px ;
+  font-weight: 450;
+  font-size:18px ;
+  text-transform: capitalize;
+ }
+ .btn1:hover{
+    background-color:rgb(225, 200, 204);
+    color: rgb(75, 35, 55);
+    opacity: 0.4;
+ }
+  .btn2:hover{
+    background-color:rgb(225, 200, 204);
+    color: rgb(75, 35, 55);
+    opacity: 0.4;
+ }
+ /* \\\\\\\\\\\\\\\\\\\\\\\\\الصفحه التانيه\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+ .sec-tittle{
+    font-size: 70px;
+    text-align: center;
+    color: rgb(75, 73, 69);
+    margin-top: 120px;
+}
+.sec-line{
+    height: 3px;
+    width: 200px;
+    background-color: rgb(135, 80, 116);
+    margin-top: 10px;
+    margin-left: 520;
+}
+.sec2-container{
+    width: 80%;
+    margin: auto;
+    overflow: auto;
+    height: 80vh;
+    margin-top: 80px;
+}
+.sec-iteam{
+    float: left;
+width: 30%;
+padding: 18px 14px;
+text-align: center;
+position: relative;
+border: 2px  solid  rgb(146, 108, 122);
+border-radius: 10px;
+ }
+ .sec-iteam-2{
+    margin: 0px 5%;
+}  
+.sec-info i{
+    font-size: 30px;
+    margin-top: 10px;
+    color: rgb(183, 152, 164);
+}
+.sec-info h2{
+    font-size: 27px;
+    text-transform: capitalize;
+    margin-top: 15px;
+    color: rgb(97, 56, 75);
+}
+.sec-info p{
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(125, 124, 124);
+}
+.sec-info span{
+    font-size: 17px;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: rgb(97, 56, 75);
+}
+.sec-iteam:hover .sec-info-h2{
+    color: rgb(197, 103, 156);
+    transition: 2s;
+ }
+ .sec-iteam:hover .sec-info-p{
+    color: rgb(0, 0, 0);
+    transition: 2s;
+ }
+ .sec-iteam:hover .sec-info-span{
+    color: rgb(197, 103, 156);
+    transition: 2s;
+ }
+ .sec-iteam:hover .icon{
+    color: rgb(0, 0, 0);
+    transition: 2s;
+ }
+.sec-iteam::after{
+    content: "";
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color:rgb(160, 158, 158);
+    opacity: 0;
+}
+.sec-iteam:hover::after{
+    width: 100%;
+    height: 100%;
+   opacity: 0.3;
+   transition: 2s;
+}
+.line-sec2{
+     width: 75px;
+    height: 3px;
+     background-color: rgb(135, 80, 116);
+     margin-left: 100px;
+     margin-top: 3px;
+}
+.sec-iteam:hover .line-sec2{
+     background-color: rgb(107, 106, 106);
+    transition: 2s;
+ }
+/*\\\\\\\\\\\\\\\\\\\\\\\\ الصفحه التالته\\\\\\\\\\\\\\\\\\\\\ */
+ .sec3-home{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(218, 218, 218);
+ }
+.sec3-container h2{
+    text-transform: capitalize;
+    font-size: 40px;
+ color: rgb(75, 73, 69);
+ text-align: center;
+ padding-top:40px;
+}
+ .sec3-line{
+    height: 3px;
+    width: 200px;
+    background-color: rgb(135, 80, 116);
+    margin-left: 530px;
+    margin-top: 5px;
+} 
+.sec3-parent{
+    width:80%;
+    height: 550px;
+    margin: auto;
+    overflow: auto;
+    position: relative;
+    /* background-color: black; */
+}
+/* .sec3-div{
+    width: 30%;
+    height: 200px;
+    float: left;
+    text-align: center;
+     background-size: cover;
+     padding: 18px  14px;
+     margin-top: 50px;
+    border-radius: 5px;
+    margin-left: 4%;
+    }
+    .sec3-div-2{
+        margin: 0px 1%;
+        margin-top: 50px;
+        margin-left: 2px;
+    }
+     .sec3-div-3{
+         margin: 0px 1%;
+        margin-top: 50px;
+        margin-left: 2px;
+    }
+    .sec3-div-4{
+       margin-top: 0px;
+    } 
+     .sec3-div-5{
+        margin: 0px 1%;
+        margin-left: 2px;
+    }
+    .sec3-div-6{
+        margin: 0px 1%;
+        margin-left: 2px;
+    } 
+    .sec3-img{
+        width: 100%;
+        height: 190px;
+    }
+    .sec3-img img{
+        width: 100%;
+    } */
+
+.sec3-div-1{
+    float: left;
+    width: 30%;
+    background-image: url(../img/photo_2026-07-16_22-08-42.jpg);
+  background-size: cover;
+  padding: 18px  14px;
+  text-align: center;
+margin-top: 50px;
+height: 190px;
+margin-left: 20px;
+border-radius: 5px;
+
+}
+.sec3-div-2{
+    float: left;
+    width: 30%;
+    background-image: url(../img/photo_2026-07-16_22-26-06.jpg);
+  background-size: cover;
+  padding: 18px  14px;
+  text-align: center;
+margin-top: 50px;
+height: 190px;
+margin-left: 20px;
+border-radius: 5px;
+}
+.sec3-div-3{
+    float: left;
+    width: 30%;
+    background-image: url(../img/photo_2026-07-16_22-00-18.jpg);
+  background-size: cover;
+  padding: 18px  14px;
+  text-align: center;
+margin-top: 50px;
+height: 190px;
+margin-left: 20px;
+border-radius: 5px;
+}
+.sec3-div-4{
+    float: left;
+    width: 30%;
+     background-image: url(../img/photo_2026-07-09_01-17-22.jpg);
+  background-size: cover;
+  padding: 18px  14px;
+  text-align: center;
+margin-top: 20px;
+height: 190px;
+margin-left: 20px;
+border-radius: 5px;
+}
+.sec3-div-5{
+    float: left;
+    width: 30%;
+    background-image: url(../img/photo_2026-07-16_22-16-05.jpg);
+  background-size: cover;
+  padding: 18px  14px;
+  text-align: center;
+margin-top: 20px;
+height: 190px;
+margin-left: 20px;
+border-radius: 5px;
+}
+.sec3-div-6 {
+    float: left;
+    width: 30%;
+      background-image: url(../img/photo_2026-07-08_02-43-13.jpg);
+  background-size: cover;
+  padding: 18px  14px;
+  text-align: center;
+margin-top: 20px;
+height: 190px;
+margin-left: 20px;
+border-radius: 5px;
+}
+.sec3-img{
+  width: 100%;
+  height: 190px;
+    }
+.sec3-img img{
+  width: 100%;
+}
+    .sec3-content h2{
+        text-align: center;
+        color: rgb(141, 140, 140);
+        margin-top: -10px;
+    }
+    .sec3-content p{
+         color: rgb(226, 225, 225);
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 10px;
+    }
+    .sec3-content button{
+         margin-top: 15px;
+    padding: 5px;
+    width: 38px;
+    height: 22px;
+    border-radius: 5px;
+    border: none;
+    color: rgb(108, 107, 107);
+    background-color: rgb(255, 255, 255);
+    }
+    .sec3-content:hover  button{
+        background-color: rgb(250, 201, 210);
+        color: rgb(109, 109, 109);
+        transition: 1s;
+    }
+    .sec3-overlay{
+        position: absolute;
+        width: 304px;
+        height: 191px;
+        margin-top: -19px;
+        margin-left: -14px;
+        border-radius: 5px;
+        background-color: black;
+        opacity: 0.78;
+        visibility: hidden;
+    }
+    .sec3-div-1:hover .sec3-overlay{
+        visibility: visible;
+    }
+    .sec3-div-2:hover .sec3-overlay{
+        visibility: visible;
+    }
+    .sec3-div-3:hover .sec3-overlay{
+        visibility: visible;
+    }
+    .sec3-div-4:hover .sec3-overlay{
+        visibility: visible;
+    }
+    .sec3-div-5:hover .sec3-overlay{
+        visibility: visible;
+    }
+    .sec3-div-6:hover .sec3-overlay{
+        visibility: visible;
+    }
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\الصفحه الرابعه\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+.sec4-tittle{
+    font-size: 50px;
+    text-align: center;
+    color: rgb(75, 73, 69);
+    margin-top: 100px;
+}
+.sec4-line{
+    height: 3px;
+    width: 200px;
+    background-color: rgb(135, 80, 116);
+    margin-top: 10px;
+    margin-left: 520;
+}
+.sec4-container{
+    width: 80%;
+    margin: auto;
+    overflow: auto;
+    height: 80vh;
+    margin-top: 50px;
+}
+.sec4-iteam{
+    float: left;
+width: 30%;
+height: 200px;
+padding: 18px 14px;
+text-align: center;
+position: relative;
+border: 2px  solid  rgb(146, 108, 122);
+border-radius: 10px;
+ }
+ .sec-iteam-4{
+    margin: 0px 5%;
+}  
+.sec-iteam-5{
+    margin: 0px 5%;
+}
+.sec4-info i{
+    font-size: 30px;
+    margin-top: 10px;
+    color: rgb(183, 152, 164);
+}
+.sec4-info h2{
+    font-size: 27px;
+    text-transform: capitalize;
+    margin-top: 15px;
+    color: rgb(97, 56, 75);
+}
+.sec4-info p{
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(125, 124, 124);
+}
+.sec4-info span{
+    font-size: 25px;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: rgb(97, 56, 75);
+}
+.sec4-iteam:hover .sec4-info-h2{
+    color: rgb(197, 103, 156);
+    transition: 2s;
+ }
+ .sec4-iteam:hover .sec4-info-p{
+    color: rgb(0, 0, 0);
+    transition: 2s;
+ }
+ .sec4-iteam:hover .sec4-info-span{
+    color: rgb(197, 103, 156);
+    transition: 2s;
+ }
+ .sec4-iteam:hover i{
+    color: rgb(0, 0, 0);
+    transition: 2s;
+ }
+.sec4-iteam::after{
+    content: "";
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color:rgb(160, 158, 158);
+    opacity: 0;
+}
+.sec4-iteam:hover::after{
+    width: 100%;
+    height: 100%;
+   opacity: 0.3;
+   transition: 1.5s;
+}
+.op{
+    margin-top: 25px;
+}
+.ol{
+    margin-top: 25px;
+}
+.ok{
+    margin-top: 25px;
+}
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\الصفحه الخامسه\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+.sec5-home{
+    position: relative;
+}
+.sec5-home h2{
+    font-size: 40px;
+    margin-left: 100px;
+     color: rgb(75, 73, 69);
+     text-transform: capitalize;
+     margin-top: 100px;
+}
+.sec5-line{
+    width: 80px;
+    height: 3px;
+     background-color: rgb(135, 80, 116);
+     margin-left: 100px;
+     margin-top: 10px;
+}
+.sec5-line:hover{
+    width: 500px;
+    height: 3px;
+    background-color: rgb(135, 80, 116);
+     margin-left: 100px;
+     margin-top: 10px;
+     transition: 2s;
+}
+.sec5-home span{
+    position: absolute;
+    font-size: 17px;
+    font-weight: 600;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     color: rgb(174, 174, 174);
+    width: 500px;
+
+}.sec5-home .span2{
+    position: absolute;
+    margin-top: 100px;
+    color: rgb(95, 92, 87);
+    font-size: 19px;
+}
+.sec5-home ul{
+    list-style: none;
+    margin-top: 120px;
+    display: inline-block;
+    position: absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+.sec5-home ul li{
+    margin: 3px 0px;
+    color: rgb(171, 168, 168);
+    font-size:  15px;
+}
+.sec5-home ul li i{
+    margin: 10px;
+    color: rgb(75, 73, 69);
+    font-size: 15px;
+}
+.sec5-img{
+    margin-left: 750px;
+    height: 370px;
+    width: 300px;
+    margin-top: -20px;
+    border-radius: 5px;
+}
+.sec5-parent ul{
+    overflow: auto;
+}
+.sec5-parent ul li{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-top: 250px;
+}
+.sec5-parent .li1{
+    margin-left: 850px;
+    background-color: rgb(142, 92, 100);
+}
+.sec5-parent .li2{
+    margin-left: 10px;
+    background-color: rgb(212, 209, 209);
+}
+.sec5-parent .li3{
+    margin-left: 10px;
+   background-color: rgb(212, 209, 209);
+}
+.li2:hover{
+     background-color: rgb(142, 92, 100);
+     transition: 1s;
+}
+.li3:hover{
+     background-color: rgb(142, 92, 100);
+     transition: 1s;
+}
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\الصفحه السادسه\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+.sec6{
+    width: 100%;
+    height: 350px;
+    background-image: url(../img/photo_2026-07-12_02-12-07.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin-top: 600px;
+    position: relative;
+}
+.sec6-overlay{
+    background-color: rgba(0, 0, 0, 0.6);
+    height: 350px;
+}
+.sec6-contianer{
+    width: 80%;
+    margin: auto;
+    overflow: auto;
+    text-align: center;
+}
+.sec6iteam{
+    width: 25%;
+    float: left;
+    text-align: center;
+    padding: 18px 14px;
+   margin-top: 125px;
+}
+.sec6iteam i{
+    font-size: 35px;
+     color: rgb(197, 189, 178);
+     margin-bottom: 10px;
+}
+.sec6iteam p{
+    font-size: 20px;
+     color: rgb(197, 189, 178);
+     margin-top: 6px;
+}
+.sec6iteam h2{
+      color: rgb(197, 189, 178);
+     }
+/*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ الصفحه السابعه\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+.sec6-h2{
+    text-transform: capitalize;
+     font-size: 40px;
+     color: rgb(75, 73, 69);
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     text-align: center;
+}
+.sec6-line{
+    width: 80px;
+    height: 3px;
+     background-color: rgb(135, 80, 116);
+     margin-left: 595px;
+     margin-top: 15px;
+}
+.sec6-container{
+    width: 80%;
+    margin: auto;
+    overflow: auto;
+}
+.sec6-iteam{
+    float: left;
+    text-align: center;
+    padding: 18px 14px;
+    height: 350px;
+    width: 30%;
+    border: 2px solid rgb(119, 68, 84);
+    border-radius: 10px;
+    position: relative;
+}
+.sec6-iteam-2{
+    margin: 0px 5%;
+}
+.center{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid rgb(152, 119, 130);
+    margin: auto;
+    margin-top: 20px;
+    padding-top:18px ;
+}
+.sec6-iteam h2{
+    margin-top: 10px;
+    font-size: 20px;
+      color: rgb(97, 56, 75);
+}
+.sec6-iteam:hover h2{
+      color: rgb(238, 160, 188);
+    transition: 2s;
+}
+.center span{
+font-size: 32px;
+font-weight: bold;
+    color: rgb(97, 56, 75);
+}
+.sec6-iteam:hover span{
+       color: rgb(0, 0, 0);
+    transition: 2s;
+}
+.sec6-iteam p{
+ font-weight: 600;
+   color: rgb(141, 141, 141);
+}
+.sec6-iteam:hover p{
+       color: rgb(0, 0, 0);
+    transition: 2s;
+}
+.sec6-iteam button{
+    width: 130px;
+    height: 25px;
+    border-radius: 5px;
+     color: rgb(239, 239, 239);
+     background-color: rgb(114, 67, 89);
+     border: 1.5px solid rgb(100, 98, 98);
+     font-weight: 600;
+}
+.sec6-iteam:hover button{
+      color: rgb(197, 132, 156);
+      background-color: rgb(232, 230, 230);
+    transition: 2s;
+    border: 1.5px solid   rgb(142, 140, 140);
+}
+.sec6-iteam::after{
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color:rgb(154, 153, 153);
+    opacity: 0;
+}
+.sec6-iteam:hover::after{
+    width: 100%;
+    height: 100%;
+   opacity: 0.3;
+   transition: 2s;
+}
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\الصفحه التامنه\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+.sec8{
+    width: 100%;
+    height: 360px;
+    background-image: url(../img/photo_2026-07-12_15-30-14.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 200px;
+}
+.se8-container{
+    width: 80%;
+    overflow: auto;
+    margin: auto;
+
+}
+.sec8-overlay{
+    background-color: rgba(0, 0, 0, 0.6);
+    height: 360px;
+}
+.sec8-iteam{
+    width:550px;
+    height: 150px;
+    margin-left:-40px;
+}
+.sec8-iteam img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin:100px 250px ;
+    border: 2px solid rgb(227, 226, 226);
+}
+.sec8-iteam h2{
+    margin-top: -175px;
+    margin-left: 370px;
+    color: rgb(236, 234, 234);
+    font-size: 25px;
+}
+.sec8-iteam h3{
+    margin-left:370px ;
+    line-height: 30px;
+     color: rgb(149, 147, 147);
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     font-size: 18px;
+}
+.sec8-iteam p{
+    margin-left: 160px;
+    margin-top: 5px;
+    color: rgb(197, 196, 196);
+    font-size: 15px;
+     line-height: 20px;
+    letter-spacing: 1px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.sec8-iteam-2{
+    width:550px;
+    height: 150px;
+    float: right;
+    margin-top: -150px;
+    margin-right: 100px;
+}
+.sec8-iteam-2 img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin:100px 250px ;
+     border: 2px solid rgb(222, 221, 221);
+}
+.sec8-iteam-2 h2{
+    margin-top: -175px;
+    margin-left: 370px;
+    color: rgb(236, 234, 234);
+    font-size: 25px;
+}
+.sec8-iteam-2 h3{
+    margin-left:370px ;
+    line-height: 30px;
+     color: rgb(159, 159, 159);
+     font-size: 18px;
+
+}
+.sec8-iteam-2 p{
+    margin-left: 160px;
+    margin-top: 5px;
+    color: rgb(197, 196, 196);
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 1px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\الصفحه التاسعه\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+.sec9-h2{
+    text-transform: capitalize;
+     font-size: 40px;
+     color: rgb(75, 73, 69);
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     text-align: center;
+}
+.sec9-line{
+    width: 85px;
+    height: 3px;
+     background-color: rgb(135, 80, 116);
+     margin-left: 590px;
+     margin-top: 5px;
+}
+.sec9-container{
+    width: 80%;
+    margin: auto;
+    overflow: auto;
+ }
+.sec9-iteam{
+    float: left;
+  width: 25%;
+  height: 400px;
+  background-color: rgb(223, 221, 221);
+  padding: 18px  14px;
+  text-align: center;
+  border: 2px solid  rgb(188, 185, 185) ;
+  border-radius: 5px;
+  position: relative;
+  margin-top: 50px;
+  margin-left: 130px;
+}
+.sec9-iteam-2{
+    margin: 0px  2%;
+    margin-top: 50px;
+}
+.sec9-iteam-3{
+    margin-left:1px;
+}
+.sec9-img{
+    width: 90%;
+    margin: auto;
+    position: relative;
+}
+.sec9-img img{
+    width: 100%;
+    height: 300px;
+}
+.sec9-overlay{
+    width: 255;
+    height: 300px;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    position:absolute;
+    background-color: rgba(0, 0, 0,0.5);
+    visibility: hidden;
+} 
+.sec9-iteam:hover  .sec9-overlay{
+    visibility: visible;
+}
+.sec9-overlay a{
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+    background-color:rgb(180, 180, 180);
+    color: rgb(132, 77, 97);
+}
+.sec9-overlay a i{
+    line-height: 40px;
+}
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+.sec9-info h2{
+    text-transform: capitalize;
+    color: rgb(89, 89, 89);
+    margin-top: 10px;
+}
+.sec9-iteam:hover h2{
+    color: rgb(156, 91, 115);
+    transition: 2s;
+}
+.sec9-info p{
+    text-transform:uppercase;
+    color: rgb(132, 77, 97);
+    margin-top: 5px;
+    font-weight: bold;
+}
+.sec9-iteam:hover p{
+    color: rgb(89, 89, 89);
+    transition: 2s;
+}
+.sec9-iteam::after{
+    content: "";
+
+    height: 0;
+    width: 100%;
+
+    left: 0;
+    top: 0;
+    position: absolute;
+    background-color: rgb(62, 61, 61);
+    opacity: 0.3;
+}
+.sec9-iteam:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.2;
+    transition: 2s;
+}
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\الصفحه العاشره\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+.sec10{
+width: 100%;
+height: 100vh;
+} 
+.sec10 h2{
+    text-transform: capitalize;
+     font-size: 40px;
+     color: rgb(75, 73, 69);
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     text-align: center;
+     margin-top: 600px;
+}
+.sec10-line{
+    width: 80px;
+    height: 3px;
+     background-color: rgb(135, 80, 116);
+     margin-left: 590px;
+     margin-top: 5px;
+}
+.sec10-container{
+    width: 85%;
+    margin: auto;
+    overflow: auto;
+    /* background-color: black; */
+}
+.sec10-iteam{
+    width: 30%;
+    height: 450px;
+    float: left;
+    padding: 18px 14px;
+     /* margin-left: 130px; */
+    text-align:center ;
+    position: relative;
+    border: 2px solid  rgb(188, 185, 185) ;
+  border-radius: 5px;
+  margin-left: 30px;
+}
+.sec10-iteam-2{
+    margin: 0 2%;
+}
+.sec10-iteam-3{
+    margin-left:1px ;
+}
+.secc10-img{
+    width: 90%;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+    
+}
+.sec10-img img{
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+    /* position: absolute; */
+}
+.sec10-info i{
+    margin-top: 15px;
+    font-size: 20px;
+    color: rgb(154, 98, 118);
+    margin-left: 10px;
+}
+.sec10-info span{
+    color: rgb(97, 97, 97);
+    font-weight: bold;
+}
+.sec10-iteam:hover span{
+    color: black;
+    transition: 2s;
+}
+.sec10-info h2{
+    color: rgb(62, 62, 62);
+    margin-top: -0.5px;
+    font-size: 20px;
+}
+.sec10-iteam:hover h2{
+    color: rgb(177, 119, 141);
+    transition: 2s;
+}
+.sec10-info p{
+    color: rgb(125, 124, 124);
+    font-size: 15px;
+    margin-top: 15px;
+    word-spacing: 1.5px;
+    font-weight: bold;
+}
+.sec10-iteam:hover p{
+    color: rgb(41, 41, 41);
+    transition: 2s;
+}
+ .detales{
+     color: rgb(62,62, 62);
+     font-size: 15px;
+     font-weight: 600;
+     margin-top: 15px;
+    
+ }
+ .sec10-iteam:hover .detales{
+     color: rgb(177, 119, 141);
+    transition: 2s;
+ }
+.sec10-iteam::before{
+    content: "";
+
+    width:100% ;
+    height:0 ;
+
+    top: 0;
+    left: 0;
+
+    position: absolute;
+    z-index:-1 ;
+
+    background-color: rgb(44, 43, 43);
+    opacity: 0.2;
+    border-radius: 4px;
+}
+.sec10-iteam:hover::before{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    opacity: 0.2;
+    transition: 2s;
+    border-radius: 4px;
+}
+.detales-line{
+     width: 75px;
+    height: 3px;
+     background-color: rgb(135, 80, 116);
+     margin-left: 108px;
+     margin-top: 3px;
+}
+.sec10-iteam:hover .detales-line{
+    background-color: gray;
+    transition: 2s;
+}
+.sec11{
+    width: 100%;
+    height: 50vh;
+     background-color: rgb(223, 221, 221);
+}
+.sec11-img  img{
+    width: 170px;
+    height: 170px;
+    margin-left: 545px;
+    margin-top: 20px;
+    border-radius: 50%;
+ }
+ .sec11-icone{
+    margin-top: 10px;
+    margin-left: 460px;
+ }
+ .sec11-icone .mn{
+    background-color: rgba(131, 90, 106, 0.767);
+    color: rgb(235, 235, 235);
+    padding: 13px  15px;
+    border-radius: 50%;
+    font-size: 28px;
+ }
+ .as:hover{
+   color: rgba(131, 90, 106, 0.767);
+   background-color: rgb(175, 174, 174); 
+    transition: 1s;
+ }
+ .ad:hover{
+   color: rgba(131, 90, 106, 0.767);
+   background-color: rgb(175, 174, 174); 
+    transition: 1s;
+ }
+ .af:hover{
+   color: rgba(131, 90, 106, 0.767);
+   background-color: rgb(175, 174, 174); 
+    transition: 1s;
+ }
+ .ag:hover{
+   color: rgba(131, 90, 106, 0.767);
+   background-color: rgb(175, 174, 174); 
+    transition: 1s;
+ }
+  .ah:hover{
+   color: rgba(131, 90, 106, 0.767);
+   background-color: rgb(175, 174, 174); 
+    transition: 1s;
+ }
+ .aj:hover{
+   color: rgba(131, 90, 106, 0.767);
+   background-color: rgb(175, 174, 174); 
+    transition: 1s;
+ }
+ .sec11 p{
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 500px;
+    margin-top: 15px;
+    color: rgba(78, 78, 78, 0.767);
+ }
+ .nn:hover{
+     color: rgb(0, 0, 0);
+     transition: 1s;
+ }
